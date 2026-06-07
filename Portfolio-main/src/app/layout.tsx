@@ -9,7 +9,7 @@ export const viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Professional Portfolio | Om Nilesh Chaudhari",
+  title: "Professional Portfolio | Nitin Wagh",
   description:
     "Java Backend Developer portfolio — RESTful APIs, Microservices, Spring Boot, Hibernate/JPA, JWT, MySQL, PostgreSQL, Docker, AWS, and CI/CD.",
   keywords: [
