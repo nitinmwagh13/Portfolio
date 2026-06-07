@@ -48,7 +48,7 @@ const DeveloperInAction = () => {
                 <ul className="space-y-4">
                   <li className="flex items-center gap-3">
                     <FiCheckCircle className="text-blue-500 text-xl" />
-                    <span>Backend Development (Java + Spring Boot)</span>
+                    <span>FullStack Development (Java + Spring Boot+ ReactJs)</span>
                   </li>
                   <li className="flex items-center gap-3">
                     <FiCheckCircle className="text-blue-500 text-xl" />

@@ -67,15 +67,15 @@ const Hero = () => {
             transition={{ duration: 0.8 }}
           >
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-2">
-              <span className="block text-2xl md:text-3xl font-medium text-gray-400 mb-2">Hi, I&apos;m</span>
-              <span className="text-blue-400 drop-shadow-2xl">Nitin Wagh</span>
+              <span className="block text-2xl md:text-3xl font-medium text-gray-400 mb-2">Hie, I&apos;m</span>
+              <span className="text-blue-400 drop-shadow-2xl">Nitin M Wagh</span>
             </h1>
             <h2 className="text-2xl md:text-4xl font-bold text-white/90 mb-6">
-              Java Backend Developer
+              Java FullStack Developer
             </h2>
             <p className="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed max-w-2xl">
               Specializing in <span className="text-blue-400">Java · Spring Boot · Microservices</span> and <span className="text-blue-400">RESTful APIs</span>. 
-              I architect secure, high-performance backend systems with JWT authentication, Redis caching, and AI integration. 
+              I architect secure, high-performance backend systems with JWT authentication, and AI integration. 
               Proven track record of delivering 15+ production APIs and microservices-based solutions.
             </p>
 
@@ -100,7 +100,7 @@ const Hero = () => {
           </motion.div>
 
           <motion.div
-            className="md:w-1/2 relative"
+            className="md:w-1/2 flex justify-center items-center"
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
@@ -110,7 +110,6 @@ const Hero = () => {
                 src="/nitin-profile.png"
                 alt="Profile Photo"
                 fill
-                // style={{ objectFit: "cover" }}
                 sizes="(max-width: 768px) 256px, 320px"
                 className="object-cover object-[50%_18%] scale-110"
                 priority

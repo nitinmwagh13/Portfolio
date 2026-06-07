@@ -7,7 +7,6 @@ interface Project {
   id: number;
   title: string;
   period?: string;
-  company?: string;
   description: string;
   highlights?: string[];
   image?: string;
@@ -46,68 +45,53 @@ const Projects = () => {
     {
       id: 1,
       title: 'Hospital Information Management System',
-      period: 'Jan 2025 — Present',
+      period: 'Oct2025 — Apr2026',
       description:
         'Full stack hospital management system for managing patients, doctors, appointments, billing, and medical records.',
       highlights: [
-        'Built backend services using Java, Spring Boot, Hibernate, and JPA, following clean architecture and best practices.',
-        'Implemented OAuth-based authentication and authorization for secure user access (Admin, Doctor, Patient roles).',
-        'Designed scalable RESTful APIs and adopted Microservices architecture for modular, maintainable services.',
+        'Built backend services using Java, Spring Boot, Hibernate, and JPA, following clean architecture and best practices',
+        'Implemented OAuth-based authentication and authorization for secure user access (SuperAdmin,Admin, Doctor, Patient roles).',
+        'Designed scalable RESTful APIs and adopted Microservices architecture for modular, maintainable services..',
         'Developed a dynamic, responsive frontend using React.js, Bootstrap, HTML, CSS, and JavaScript.',
         'Integrated PostgreSQL for efficient data storage, payment gateway for billing, and Docker for consistent deployment.',
         'Performed API testing using Bruno and Postman to ensure performance, reliability, and security.',
       ],
-      image: '/security-system.png',
-      technologies: [
-        'Java',
-        'Spring Boot',
-        'Hibernate',
-        'JPA',
-        'OAuth',
-        'Microservices',
-        'React.js',
-        'Bootstrap',
-        'PostgreSQL',
-        'Docker',
-        'Postman',
-        'Bruno',
-      ],
-      githubUrl: 'https://github.com/your-github-link',
-      liveUrl: 'https://your-live-demo-link.com',
+      image: '/ecommerce-platform.png',
+      technologies: ['Java', 'Spring Boot', 'Spring Security',  'Microservices','JWT', 'Spring Data JPA', 'Hibernate', 'PostgreSql', 'Postman', 'Docker', 'ReactJs', 'Bootstrap', 'Oauth',],
+      githubUrl: 'https://github.com/nitinmwagh13',
+      liveUrl: 'https://ai-powered-shopping-plafltform.vercel.app/',
     },
-  
     {
       id: 2,
-      title: 'Car Rental System',
-      period: 'Feb 2025 — Jun 2025',
+      title: 'Urban Ride Application',
+      period: 'Nov 2024 — Present',
       description:
-        'Full stack online car rental system to manage vehicle bookings, customer registrations, and rental operations.',
+        'Full stack online car rental system to manage vehicle bookings, customer registrations, and rental operations..',
       highlights: [
-        'Built backend services using Java, Spring Boot, Spring JDBC, and Spring Security for secure, efficient processing.',
+        'Built backend services using Java, Spring Boot, Spring JDBC, and Spring Security for secure, efficient processing..',
         'Implemented authentication and authorization with Spring Security for Admin and Customer roles.',
         'Designed RESTful APIs for booking, car availability, user management, and payment processing.',
         'Created a responsive, interactive frontend using React.js, HTML, CSS, and JavaScript.',
         'Implemented car listing, booking, availability checks, rental history, and pricing calculation.',
         'Ensured proper validation, exception handling, and secure data handling across the application.',
-        'Tested APIs using Postman and followed clean coding practices for scalability and maintainability.',
+        'Tested APIs using Postman and followed clean coding practices for scalability and maintainability.'
       ],
-      image: '/ecommerce-platform.png',
-      technologies: [
-        'Java',
-        'Spring Boot',
-        'Spring JDBC',
-        'Spring Security',
-        'REST APIs',
-        'React.js',
-        'HTML',
-        'CSS',
-        'JavaScript',
-        'Postman',
-      ],
+      image: '/security-system.png',
+      technologies: ['Java', 'Spring Boot', 'SpringJDBC', 'SpringSecurity', 'RestApi', 'ReactJs', 'MySQL'],
+      githubUrl: 'https://github.com/nitinmwagh13',
     },
+
+
+
+
+
+
+
+
+
   ];
 
-  return(
+  return (
     <section id="projects" className="py-20 bg-gray-950 overflow-hidden relative">
       {/* Background blobs for 3D depth feel */}
       <div className="absolute top-0 left-1/4 w-96 h-96 bg-purple-600/10 rounded-full blur-[120px] -translate-y-1/2"></div>

@@ -21,7 +21,7 @@ const certificates: Certificate[] = [
     title: 'Java Full Stack Developer Certificate',
     issuer: 'Seed Infotech Ltd',
     date: 'Feb 2025',
-    image: publicImage('Full Stack Java Development.png'),
+    image: publicImage('JAVA Cirtificate.pdf'),
     description:
       'Trained in Core Java, Spring Boot, Spring Security, Hibernate, MySQL, REST APIs, and React.js.',
   },
@@ -30,10 +30,10 @@ const certificates: Certificate[] = [
     title: 'HackerRank Advanced SQL',
     issuer: 'HackerRank',
     date: '2024',
-    image: publicImage('hackerRanK.png'),
+    image: publicImage('#'),
     description:
       'Advanced SQL certification demonstrating proficiency in complex queries, joins, and database operations.',
-    verifyUrl: 'https://www.hackerrank.com/certificates/37a133c7141a',
+    verifyUrl: '#',
   },
 ];
 

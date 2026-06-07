@@ -13,14 +13,20 @@ const Education = () => {
     {
       school: 'Anuradha Engineering College, Chikhali, Maharashtra',
       degree: 'Bachelor of Engineering — Information Technology',
-      duration: 'Jul 2021 — Jun 2024',
-      details: 'CGPA: 7.57/10',
+      duration: 'Jul 2020 — Jun 2024',
+      details: 'CGPA: 7.10/10',
     },
     {
-      school: 'Government Polytechnic College, Ambad, Maharashtra',
-      degree: 'Diploma',
-      duration: 'Aug 2018 — Jun 2021',
-      details: 'Percentage: 78.51%',
+      school: 'Rajshree Shahu College Dhad',
+      degree: 'HSC',
+      duration: 'Aug 2017 — Jun 2018',
+      details: 'Percentage: 65.07%',
+    },
+    {
+      school: 'Vivekanad Vidya Mandir, Hiwra Ashram ',
+      degree: 'SSC',
+      duration: 'Aug 2015 — Jun 2016',
+      details: 'Percentage: 74.00%',
     },
   ];
 

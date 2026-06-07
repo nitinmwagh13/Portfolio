@@ -15,8 +15,8 @@ const About = () => {
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">About Me</h2>
           <div className="w-24 h-1 bg-blue-600 mx-auto mb-8"></div>
           <p className="text-lg text-gray-300 max-w-3xl mx-auto">
-            Java Backend Developer with hands-on experience building RESTful APIs and Microservices
-            using Core Java, Spring Boot, and Hibernate/JPA. Skilled in JWT-based security,
+            Java FullStack Developer with hands-on experience building RESTful APIs and Microservices
+            using Core Java, Spring Boot,ReactJs and Hibernate/JPA. Skilled in JWT-based security,
             multithreading, and database design with MySQL and PostgreSQL. Familiar with Docker,
             AWS deployment, and CI/CD pipelines to develop secure and high-performance backend
             systems for web and mobile applications.
@@ -33,13 +33,21 @@ const About = () => {
           >
             <h3 className="text-2xl font-bold text-white mb-6">My Expertise</h3>
             <p className="text-gray-300 mb-6">
-              I design and build scalable backend systems with Spring Boot, focusing on layered
-              architecture, secure REST APIs, and efficient data persistence with Hibernate/JPA.
+            Technical Expertise: 
+✔ Backend: Java, Spring Boot, Hibernate, JPA
+✔ Frontend: React.js, HTML, CSS, JavaScript
+✔ Databases: MySQL, PostgreSQL
+✔ Architecture: Microservices & RESTful APIs
+✔ API Testing: Bruno, Postman ,Swagger
+✔ Payment Integration: Payment Gateway Integration (secure transactions & API integration)
             </p>
             <p className="text-gray-300">
-              I also work with React.js and modern frontend basics to support full-stack delivery,
-              and integrate messaging (Kafka), caching (Redis), and AI (Spring AI) where projects
-              require it.
+            I have hands-on experience in: • Designing and developing scalable REST APIs
+• Building Microservices-based applications
+• Developing responsive UI using React.js
+• Testing APIs and ensuring performance & reliability
+I am highly focused on writing clean, maintainable, and efficient code. I enjoy solving real-world problems and continuously learning new technologies to stay updated in the fast-growing tech ecosystem.
+ I am actively looking for opportunities as a Java Full Stack Developer / Backend Developer.
             </p>
           </motion.div>
 
